@@ -1,4 +1,6 @@
+
 diem = float(input())
+
 # Loại điểm sai rồi xét ngưỡng từ cao xuống thấp.
 if diem < 0 or diem > 100:
   print("Điểm không hợp lệ")
